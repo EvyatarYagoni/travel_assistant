@@ -21,7 +21,7 @@ Follow these steps to get the application running on your local machine:
 
 1.  **Clone the Repository:**
     ```bash
-    git clone <repo-url>
+    git clone https://github.com/EvyatarYagoni/travel_assistant.git
     cd travel_assistant
     ```
 2.  **Environment Setup:**
