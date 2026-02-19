@@ -35,7 +35,7 @@ Follow these steps to get the application running on your local machine:
     Create a `.env` file and add the API key provided in the email:
     ```bash
     cp .env.example .env
-    # Open .env and paste your ANTHROPIC_API_KEY, OPENWEATHER_API_KEY, and LANGSMITH_API_KEY
+    # Open .env and paste the ANTHROPIC_API_KEY and OPENWEATHER_API_KEY
     ```
 4.  **Run the App:**
     Launch the interface:
