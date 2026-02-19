@@ -1,4 +1,4 @@
-# 🌍 Travel Assistant AI (Navan Demo)
+# 🌍 Travel Assistant AI
 
 An intelligent travel planning assistant built with **Anthropic Claude** and **LangChain**. The system seamlessly blends real-time weather data with advanced reasoning capabilities to provide accurate, personalized travel recommendations.
 
